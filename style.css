@@ -1,0 +1,602 @@
+
+/* --- NAVBAR MODERNE --- */
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+  background: transparent;
+}
+
+header.scrolled {
+  background: 76691B;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+nav ul li a {
+  color: white;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #f0c040; /* Effet doré moderne */
+}
+
+/* Ajoute du padding au début pour que la section accueil ne soit pas cachée */
+body {
+  padding-top: 70px;
+}
+
+
+
+
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+  }
+  
+  header {
+    background: #333;
+    color: #fff;
+    padding: 10px 0;
+  }
+  
+  nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+  }
+  
+  nav ul li {
+    margin: 0 15px;
+  }
+  
+  nav ul li a {
+    color: #fff;
+    text-decoration: none;
+  }
+  
+  section {
+    padding: 40px;
+  }
+  
+  h1, h2 {
+    text-align: center;
+  }
+  
+  .projet {
+    margin: 20px 0;
+  }
+  
+  .projet img {
+    max-width: 100%;
+    border: 1px solid #ccc;
+  }
+  
+  form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: auto;
+  }
+  
+  form input, form textarea {
+    margin: 10px 0;
+    padding: 10px;
+  }
+  
+  button {
+    background: #333;
+    color: #fff;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+  }
+  
+
+  nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+  }
+  
+  .nav-left img.nav-photo {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid white;
+  }
+  
+  
+:root {
+  --primary: #333;
+  --secondary: #555;
+  --accent: #f0c040;
+  --background: #f8f8f8;
+}
+
+body {
+  background: var(--background);
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+
+/* Bouton Dark Mode */
+#theme-toggle {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+  margin-left: 15px;
+  transition: transform 0.2s;
+}
+
+#theme-toggle:hover {
+  transform: scale(1.2);
+}
+
+/* MODE SOMBRE */
+body.dark {
+  background: #121212;
+  color: #eaeaea;
+}
+
+body.dark section {
+  background: #1e1e1e;
+  color: white;
+  box-shadow: 0 2px 10px rgba(255,255,255,0.05);
+}
+
+body.dark nav ul li a {
+  color: white;
+}
+
+body.dark header.scrolled {
+  background: #000;
+}
+
+body.dark .projet {
+  background: #222;
+}
+
+body.dark button {
+  background: #f0c040;
+  color: black;
+}
+
+
+
+.about-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+}
+
+.about-container p {
+  max-width: 600px;
+  font-size: 1.1rem;
+}
+
+.about-photo {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--accent);
+}
+
+
+
+#loader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+  transition: opacity 0.5s;
+}
+
+/* Spinner */
+.spinner {
+  width: 60px;
+  height: 60px;
+  border: 6px solid #ccc;
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: spin 1s infinite linear;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+body.dark #loader {
+  background: #121212;
+}
+
+
+
+button[type="submit"] {
+  background: var(--primary);
+  color: white;
+  padding: 12px;
+  font-size: 1rem;
+  border-radius: 6px;
+  transition: transform 0.2s, background 0.3s;
+}
+
+button[type="submit"]:hover {
+  transform: scale(1.05);
+  background: var(--accent);
+}
+
+
+/* ====== À PROPOS (layout premium) ====== */
+#about .about-container {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;   /* colle le bloc sur la gauche */
+  gap: 40px;                     /* espace photo <-> texte */
+  max-width: 1000px;
+  margin: 0 auto;                /* centre la section dans la page */
+  padding: 10px 10px;
+}
+
+#about .about-photo {
+  width: 200px;                  /* un peu plus grand */
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;                /* évite que l’image rétrécisse */
+  border: 4px solid #f0c040;     /* accent */
+  box-shadow: 0 12px 28px rgba(0,0,0,0.18);
+}
+
+/* texte plus lisible */
+#about .about-text {
+  max-width: 680px;              /* meilleure “présentation” du texte */
+}
+
+#about .about-text p {
+  font-size: 1.08rem;
+  line-height: 1.75;
+  margin: 0 0 12px;
+}
+
+
+section {
+  scroll-margin-top: 110px; /* même valeur que padding-top du body */
+}
+
+.skill-name {
+  margin-top: 12px;
+  font-size: 22px;
+  font-weight: 700;
+  color: #f7df1e;
+}
+
+/* Conteneur à gauche */
+.skills-zone {
+  display: flex;
+  justify-content: flex-start;
+  margin: 20px 0;
+}
+
+/* Version mini de ta card */
+.card-mini {
+  background-color: #25241c;
+  border: 3px solid #f7df1e;
+  border-radius: 20px;
+  padding: 15px 20px;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  width: 140px; /* petite largeur */
+}
+
+/* Logo version mini */
+.card-mini svg,
+.card-mini img {
+  width: 60px;      /* taille du logo = taille d’un titre h2 */
+  height: 60px;
+  margin-bottom: 8px;
+}
+
+/* Nom de la compétence */
+.card-mini span {
+  color: #f7df1e;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+
+.card-mini {
+  background-color: #25241c;
+  border: 3px solid #f7df1e;
+  border-radius: 20px;
+  padding: 15px 20px;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  width: 140px;
+}
+
+.logo-mini {
+  width: 60px;    /* ← taille EXACTEMENT comme "Compétences" */
+  height: 60px;
+  object-fit: contain;
+  margin-bottom: 8px;
+}
+
+.card-mini span {
+  color: #f7df1e;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.skills-zone {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: flex-start;
+  margin-top: 25px;
+}
+
+.card-mini {
+  background-color:#ffffff;
+  border: 3px solid #f7df1e;
+  border-radius: 20px;
+  width: 130px;
+  height: 155px;
+  padding: 15px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-mini {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  margin-bottom: 8px;
+}
+
+.card-mini span {
+  color: #f7df1e;
+  font-size: 18px;
+  font-weight: bold;
+  text-align: center;
+}
+
+
+
+.veille-section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.veille-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.veille-card {
+  background: #25241c;
+  border: 3px solid #f7df1e;
+  border-radius: 20px;
+  width: 350px;
+  padding: 25px;
+  text-align: left;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+.veille-card:hover {
+  transform: translateY(-5px);
+}
+
+.icon {
+  width: 60px;
+  height: 60px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.veille-card a {
+  display: block;
+  margin-top: 10px;
+  color: #f7df1e;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.veille-card a:hover {
+  text-decoration: underline;
+}
+
+.icon {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 10px;
+}
+
+
+.veille-card {
+  background: #1a1a1a;
+}
+
+.veille-card h3 {
+  color: #ffffff;
+}
+
+.veille-card p {
+  color: #dcdcdc;
+  line-height: 1.55;
+}
+
+.veille-card a {
+  color: #f7df1e;
+  font-weight: 600;
+}
+
+
+/* --- Mise en page section projets --- */
+.section-projects { padding: 50px 0; }
+.section-projects .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+
+/* Titre dynamique : gradient + curseur */
+.projects-title {
+  display: flex; align-items: baseline; gap: 8px;
+  justify-content: center; text-align: center; margin-bottom: 22px;
+  font-size: clamp(22px, 3.2vw, 34px); font-weight: 800;
+}
+.projects-title .spark {
+  background: linear-gradient(90deg, #f59e0b, #22d3ee, #a78bfa);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  animation: hue 6s linear infinite;
+}
+.projects-title .cursor {
+  color: #f59e0b; font-weight: 400; animation: blink 1s steps(2, start) infinite;
+}
+@keyframes blink { 50% { opacity: 0; } }
+@keyframes hue { 0% { filter: hue-rotate(0deg); } 100% { filter: hue-rotate(360deg); } }
+
+/* Grille de cartes */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+}
+
+/* Carte projet cliquable */
+.project-card {
+  background: var(--panel, #121212);
+  border: 1px solid rgba(0,0,0,.15);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0,0,0,.08);
+  transition: transform .15s ease, box-shadow .2s ease;
+}
+.project-card:hover { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(0,0,0,.12); }
+
+/* Toute la zone image+texte est cliquable */
+.project-link { display: block; color: inherit; text-decoration: none; }
+.project-cover {
+  width: 100%; height: 180px; object-fit: cover; display: block;
+  background: #e5e7eb; /* fallback si image absente */
+}
+.project-body { padding: 14px 14px 6px; }
+.project-body h3 { margin: 0 0 6px; font-size: 18px; }
+.project-body p { margin: 0 0 8px; color: #888; font-size: 14px; }
+
+/* Actions : boutons sous l’image */
+.project-actions {
+  display: flex; gap: 10px; padding: 0 14px 14px; flex-wrap: wrap;
+}
+.btn {
+  display: inline-block; padding: 8px 12px; border-radius: 10px;
+  font-weight: 600; text-decoration: none; transition: transform .08s ease;
+}
+.btn:active { transform: translateY(1px); }
+.btn-primary { background: #facc15; color: #18181b; }
+.btn-primary:hover { filter: brightness(1.05); }
+.btn-ghost { background: transparent; color: #facc15; border: 1px solid #facc15; }
+.btn-ghost:hover { background: rgba(250, 204, 21, .08); }
+
+/* Si tu as un thème clair/foncé via :root variables, adapte ces couleurs :
+:root { --panel: #111827; }  body.light { --panel: #ffffff; } etc.
+*/
+
+
+/* Style commun à toutes les cards projet */
+.project-card {
+  background: var(--panel, #1d1d1d);   /* adapte selon ton thème */
+  border: 2px solid #facc15;          /* jaune */
+  border-radius: 14px;                /* même rayon que tes autres cards */
+  overflow: hidden;
+  transition: transform .12s ease, box-shadow .15s ease;
+}
+
+/* Optionnel : petit lift au survol */
+.project-card:hover {
+  transform: translateY(-2px);
+}
+
+.title-badge {
+  padding: 8px 14px;
+  border: 3px solid #facc15; /* jaune */
+  border-radius: 12px;
+  display: inline-block;
+  
+}
+
+.title-border {
+  padding: 6px 14px;                 /* espace interne */
+  border: 3px solid #facc15;         /* bordure jaune */
+  border-radius: 12px;               /* coins arrondis */
+  display: inline-block;             /* important pour entourer le texte */
+}
+
+/* Conteneur de la section projets (si pas déjà fait) */
+.section-projects .container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Titre + badge : aligné à gauche, plus petit */
+.projects-title-left {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  justify-content: flex-start;              /* aligné à gauche */
+  margin: 6px 0 10px;
+  line-height: 1;
+  font-size: clamp(16px, 2.2vw, 20px);      /* plus petit */
+}
+
+/* Le badge qui porte la bordure jaune (fond transparent) */
+.badge-outline {
+  display: inline-block;
+  padding: 4px 10px;
+  border: 2px solid #facc15;                /* jaune */
+  border-radius: 10px;
+  background: transparent;
+}
+
+/* Texte du badge : NOIR (fixe), pas de dégradé */
+.badge-text {
+  color: #111;                               /* noir */
+  font-weight: 800;
+  letter-spacing: .2px;
+}
+
+/* Si tu gardes le curseur | */
+.cursor {
+  color: #f59e0b;
+  animation: blink 1s steps(2, start) infinite;
+}
+@keyframes blink { 50% { opacity: 0; } }
+
+/* (Optionnel) mode sombre : texte blanc dans le badge */
+@media (prefers-color-scheme: dark) {
+  .badge-text { color: #f9fafb; }            /* blanc en dark mode */
+}

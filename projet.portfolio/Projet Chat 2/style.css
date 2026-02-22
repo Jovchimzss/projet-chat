@@ -1,0 +1,210 @@
+@import url('https://fonts.googleapis.com/css2?family=Merienda:wght@300..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+
+}
+
+body {
+    font-family: "Merienda", serif;
+}
+
+.navbar {
+    position: absolute;
+    padding: 6px;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #061339;
+}
+
+.navbar a {
+    color: white;
+    font-size: 19px;
+    margin-left: 10rem;
+    list-style: none;
+}
+
+.background {
+    background-image: url(/img/background.jpg);
+    padding: 80px;
+    color: #FFF;
+    text-align: center;
+}
+
+
+.form-container {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    margin-left: 100px;
+    margin-top: 2.5rem;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 5px;
+    font-family: "Merienda", serif;
+}
+
+.adoption-form {
+    display: flex;
+    flex-direction: column;
+    font-family: "Merienda", serif;
+}
+
+.adoption-form label {
+    margin-bottom: 8px;
+}
+
+.adoption-form select,
+.adoption-form textarea {
+    padding: 10px;
+    margin-bottom: 16px;
+    font-size: 16px;
+}
+
+.adoption-form textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.adoption-form button {
+    background-color: #0fea37;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.adoption-form button:hover {
+    background-color: #0fea37;
+}
+
+
+header {
+    display: grid;
+    grid-template-columns: 50% 50%;
+}
+
+h1 {
+    font-size: 3rem;
+    margin-bottom: 12px;
+}
+
+.carousel {
+    height: 100vh;
+    width: 50vw;
+    position: relative;
+    margin-left: 500px;
+    margin-top: -350px;
+}
+
+.carousel button {
+    position: absolute;
+    background: none;
+    border: none;
+    outline: none;
+    font-size: 2.6rem;
+    z-index: 2;
+    cursor: pointer;
+    color: rgb(243, 241, 241);
+    transform: translateY(-50%);
+    top: 200px;
+}
+
+#prev {
+    left: 50px;
+}
+
+#next {
+    right: 50px;
+
+}
+
+.carousel li {
+    list-style: none;
+}
+
+.slide {
+    position: absolute;
+    height: 50%;
+    width: 100%;
+    opacity: 0;
+    transition: 0.4s ease-in-out;
+}
+
+.slide.active {
+    opacity: 1;
+}
+
+.slide img {
+    display: block;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.hu{
+    background-color: #dddddd;
+    margin-top: -200px;
+    width: 100%; 
+    padding: 10px;
+}
+
+
+h2 {
+    font-size: 24px; 
+    font-weight: bold;
+    margin-bottom: 20px;  
+    text-align: left; 
+    max-width: 600px; 
+    margin-left: 100px;
+    font-family: "Merienda", serif; 
+}
+
+p {
+    font-size: 16px; 
+    line-height: 1.6; 
+    color: black; 
+    margin-bottom: 16px; 
+    text-align: justify; 
+    max-width: 900px; 
+    margin-left: 100px; 
+    font-family: "Merienda", serif;
+}
+footer{
+    background-color:  #061339;
+    color: #b7b7b7;
+    text-align: end;
+    font-size: 16px; 
+    font-family: "Merienda", serif;
+    padding: 10px;
+}
+.icône-chat{
+    color: #061339;
+    height: 130px;
+    width: 130px;
+    position: relative;
+    top: -205px;
+    margin-left: 1100px; 
+    background-image: url('img/tete-chat.png');
+    background-blend-mode: multiply;
+    
+}
+
+.icône-chat:hover {
+    filter: hue-rotate(90deg); 
+    transition: filter 1s ease;
+    cursor: pointer;
+    background-color: #061339;
+}

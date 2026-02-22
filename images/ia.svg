@@ -1,0 +1,20 @@
+<svg width="512" height="512" viewBox="0 0 24 24" fill="none"
+xmlns="http://www.w3.org/2000/svg">
+<path d="M12 2C10.9 2 10 2.9 10 4V5.2C7.2 6 5.2 8.7 5.2 12V15.5C5.2 18.5 7.7 21 10.7 21H13.3C16.3 21 18.8 18.5 18.8 15.5V12C18.8 8.7 16.8 6 14 5.2V4C14 2.9 13.1 2 12 2Z"
+stroke="#F7DF1E" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+
+<!-- Yeux du robot -->
+<circle cx="9.5" cy="12" r="1.2" fill="#F7DF1E"/>
+<circle cx="14.5" cy="12" r="1.2" fill="#F7DF1E"/>
+
+<!-- Bouche style robot -->
+<path d="M9 15H15" stroke="#F7DF1E" stroke-width="1.7" stroke-linecap="round"/>
+
+<!-- Antenne -->
+<line x1="12" y1="2" x2="12" y2="0.8" stroke="#F7DF1E" stroke-width="1.7" stroke-linecap="round"/>
+<circle cx="12" cy="0.8" r="0.8" fill="#F7DF1E"/>
+
+<!-- Oreilles/capteurs -->
+<rect x="3.3" y="11" width="1.4" height="3" rx="0.6" fill="#F7DF1E"/>
+<rect x="19.3" y="11" width="1.4" height="3" rx="0.6" fill="#F7DF1E"/>
+</svg>
